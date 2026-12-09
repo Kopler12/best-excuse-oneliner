@@ -7,6 +7,7 @@ and it lands on the surprise turn at the end.
 
 import os
 
+# The joke lands because giving up sounds more honest than blaming the hardware.
 ENTRY = (
     "My laptop died, my charger died, and at some point I stopped "
     "troubleshooting and just accepted my fate."
